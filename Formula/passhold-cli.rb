@@ -1,28 +1,28 @@
 class PassholdCli < Formula
   desc "Password manager in a terminal: secrets for scripts and an SSH agent"
   homepage "https://keyrook.com/passhold/"
-  version "0.5.0"
+  version "0.5.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.0/passhold-0.5.0-macos-arm64.tar.gz"
-      sha256 "00012fa67fb8e15a23f47ddf68917eb7c1f3a1631264e3fad8335c199fe4bbfc"
+      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.1/passhold-0.5.1-macos-arm64.tar.gz"
+      sha256 "47c15042e3696a1e40fc27ad4af62a977c050fce4ebc590839a0e00c851959b2"
     end
     on_intel do
-      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.0/passhold-0.5.0-macos-x64.tar.gz"
-      sha256 "358ccdf12069649553f4ecf0d0e97de4500700ca9f4c89857cca7d29c18d5c3f"
+      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.1/passhold-0.5.1-macos-x64.tar.gz"
+      sha256 "ab8cbc970466a9c3b3cda5ea42db6e7e12d387a746a481ab419152160738247c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.0/passhold-0.5.0-linux-arm64.tar.gz"
-      sha256 "31ebff62675bd87ef73846518285acd6e20dec91c9e59968449eb27f4a76bc12"
+      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.1/passhold-0.5.1-linux-arm64.tar.gz"
+      sha256 "7c6a4f097abc69558240920cb0d2d46a1fd26d1a460eaab6dc1e4d1477e1f1d0"
     end
     on_intel do
-      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.0/passhold-0.5.0-linux-x64.tar.gz"
-      sha256 "d0ee12f6131de57983a9c87b82e377a61f5ef77f34a9cea2704393837f51ec5f"
+      url "https://github.com/keyrook/passhold/releases/download/cli-v0.5.1/passhold-0.5.1-linux-x64.tar.gz"
+      sha256 "fa171429b8df922474609be271f5519a52e73b0bf48d5933ad2cef2dbae53cd7"
     end
   end
 
